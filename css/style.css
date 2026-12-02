@@ -1,0 +1,299 @@
+* {
+	box-sizing: border-box; 
+}
+
+:root {
+    --text: #1E1E1E;
+    --info: #006400;    
+    --hero: #B8FFD8;
+    --back: #FFF7E8;
+}
+
+h1, h2, h3, h4, h5, h6, p, ul, ol {
+    margin: 0;  
+    padding: 0;
+}
+
+dl {
+    margin: 0;
+    padding: 0;
+    color: #1E1E1E;
+}
+
+dt, dd {
+    margin: 0;
+    padding: 0;
+    color: #1E1E1E;
+}
+
+a {
+    color: var(--text);
+    font-family: "Montserrat", sans-serif;
+    color: #1E1E1E;
+}
+
+p {
+    color: var(--text);
+    font-family: "Montserrat", sans-serif;
+    color: #1E1E1E;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+body {
+    background-color: var(--back);
+    margin: 0;
+}
+
+.contenitoregran {
+    max-width: 1304px;
+  margin-inline: auto;
+}
+
+.contenitorepicc {
+    max-width: 844px;
+  margin-inline: auto;
+  
+}
+
+.contenitorepiccoliss {
+    max-width: 476px;
+  margin-inline: auto;
+
+}
+
+.contenitorepiccolissimo {
+    max-width: 476px;
+  margin-inline: auto;
+}
+
+header .contenitoregran {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--info);
+    padding-block: 14px;
+}
+
+footer .contenitoregran {
+    display: flex;
+    justify-content: space-between;
+    padding-block: 20px 16px;
+}
+
+header ul {
+    display: flex;
+    gap: 21px;
+    list-style: none;
+}
+
+footer ul {
+    display: flex;
+    gap: 21px;
+    list-style: none;
+}
+
+.titolo {
+    font-weight: 700;
+}
+
+header a {
+    font-size: 16px;
+    text-decoration: none;
+}
+
+footer a {
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.imginizio {
+    margin-top: 24px;
+}
+
+.titolone {
+    font-family: "Squada One", sans-serif;
+    font-size: 64px;
+    color: var(--info);
+    margin-bottom: 11px; 
+}
+
+.home {
+    margin-top: 54px;
+}
+
+.home dl {
+    font-family: "Montserrat", sans-serif;
+}
+
+.titolino {
+    padding-top: 14px;
+    border-top: 1px solid var(--info);
+    font-size: 24px;
+    margin-bottom: 12px;
+    width: fit-content;
+}
+
+.frase {
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.verde {
+    border-left: 5px solid var(--info);
+    padding-left: 7px;
+}
+
+.verdone {
+    margin-top: 68px;
+    margin-bottom: 68px;
+    border-bottom: 1px solid var(--info);
+}
+
+.verdoni {
+    margin-top: 68px;
+    border-bottom: 1px solid var(--info);
+}
+
+.titolhero {
+    font-family: "Squada One", sans-serif;
+    font-size: 64px;
+    text-align: center;
+    color: var(--info); 
+    padding-bottom: 11px;
+    border-bottom: 1px solid var(--info);    
+}
+
+.heropar {
+    margin-top: 11px;
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+.hero {
+    background-color: var(--hero);
+    padding-top: 122px;
+    padding-bottom: 90px;
+    margin-bottom: 60px;
+}
+
+.esempi {
+    font-weight: 700;
+    font-size: 24px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--info);
+}
+
+.contenitorepiccoliss dt {
+    margin-top: 11px;
+    font-family: "Squada One", sans-serif;
+    font-size: 64px;
+    color: var(--info); 
+}
+
+.contenitorepiccoliss dd {
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+}
+
+.picco {
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--info);
+}
+
+.contenitorepiccoliss {
+    margin-top: 56px;
+    margin-bottom: 59px;
+}
+
+.esempis {
+    border-top: 1px solid var(--info);
+}
+
+.vedi {
+    margin-top: 17px;
+    margin-bottom: 62px;
+    font-size: 24px;
+    text-align: right;
+}
+
+.contenitorepicc img {
+    margin-top: 24px;
+    margin-bottom: 24px;
+}
+
+.paragrafi {
+    font-size: 32px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--info);
+}
+
+.animale {
+    font-family: "Squada One", sans-serif;
+    font-size: 64px;
+    color: var(--info);
+    text-align: center;
+    padding-block: 11px;
+    background-color: var(--hero);
+    border-top: 1px solid var(--info);
+    border-bottom: 1px solid var(--info);
+    margin-bottom: 11px;
+}
+
+.immagini {
+    display: flex;
+    gap: 24px;
+}
+
+.immagini img {
+    flex: 1 1 0;
+    min-width: 0;
+    width: 100%;
+    }
+
+.bianco {
+    background-color: #FFFFFF;
+    padding-block: 44px 68px;
+}
+
+.ending {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid var(--info);
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--info);
+}
+
+.contenitorepiccolissimo dt {
+    margin-top: 125px;
+    font-family: "Squada One", sans-serif;
+    font-size: 48px;
+    color: var(--info); 
+}
+
+.contenitorepiccolissimo dd {
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+}
+
+.sotto {
+    margin-top: 17px;
+    margin-bottom: 132px;
+}
+
+.articolo {
+    font-size: 14px;
+    text-align: right;
+}
+
+@media (max-width: 800px) {
+
+    .heropar {
+    margin-top: 11px;
+    margin-bottom: 40px;
+    font-size: 28px;
+    }
+
+}
